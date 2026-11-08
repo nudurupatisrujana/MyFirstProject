@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Quiz Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Welcome Section -->
+        <div id="welcome-screen">
+            <h1>Welcome to Quiz Master</h1>
+
+            <p>Test your knowledge with our online quiz!</p>
+
+            <h3>Quiz Instructions</h3>
+
+            <ul>
+                <li>Total Questions: 10</li>
+                <li>Each question has 4 options.</li>
+                <li>Select only one answer.</li>
+                <li>Your score will be displayed at the end.</li>
+            </ul>
+
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+
+        <!-- Quiz Section -->
+        <div id="quiz-screen" style="display: none;">
+
+            <h1>Quiz Master</h1>
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 10</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="options-container">
+                <button class="option">Option A</button>
+                <button class="option">Option B</button>
+                <button class="option">Option C</button>
+                <button class="option">Option D</button>
+            </div>
+
+            <button id="next-btn" disabled>Next Question</button>
+
+        </div>
+
+
+        <!-- Result Section -->
+        <div id="result-screen" style="display: none;">
+
+            <h1>Quiz Completed!</h1>
+
+            <h2>Your Results</h2>
+
+            <p id="final-score">Your Score: 0/10</p>
+
+            <p id="result-message">Good job!</p>
+
+            <button id="restart-btn">Play Again</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
